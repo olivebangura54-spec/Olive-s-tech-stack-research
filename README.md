@@ -1,5 +1,6 @@
-            CHATGPT TECH STACK
-        #PROJECT DESCRIPTION
+               CHATGPT TECH STACK.                                                                                                                    
+        Company name:OpenAi
+      PROJECT DESCRIPTION
    overview of ChatGpt's techstack including tools.frameworks and reason for their use
 ----
 ##PROGRAMMING LANGUAGE:Python
